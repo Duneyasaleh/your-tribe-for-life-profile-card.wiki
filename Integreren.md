@@ -4,6 +4,9 @@ In de Integratiefase van mijn project ben ik van plan om de volgende stappen te 
 
 1. **SvelteKit Setup:** Ik begin met het opzetten van een nieuw SvelteKit-project of het integreren van SvelteKit in een bestaand project, afhankelijk van mijn projectvereisten.
 
+![image](https://github.com/Duneyasaleh/your-tribe-for-life-profile-card/assets/54691201/b3cfe500-023c-47f0-825b-6884046fc1b3)
+
+
 2. **Prismic Instellen:** Ik configureer mijn Prismic-account en stel de contenttypes in die ik wil gebruiken voor mijn website. Dit omvat het maken van de nodige Custom Types voor de inhoud van mijn profile card en andere elementen.
 
 3. **Koppelen van Prismic en SvelteKit:** Ik gebruik de Prismic API om inhoud van Prismic op te halen en deze in mijn SvelteKit-project te integreren. Dit omvat het schrijven van code om de gegevens van Prismic op te halen en deze dynamisch weer te geven op mijn website.
